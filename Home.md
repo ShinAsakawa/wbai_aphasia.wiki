@@ -1,10 +1,13 @@
 Welcome to the wbai_aphasia wiki!
 https://github.com/ShinAsakawa/wbai_aphasia/wiki/
+
 \nocite{SM89}
+
 # はじめに
-{\Xerion}とは PMSP96~\citep{PMSP96}で用いられたデータセットの運用を目指した __Python__  **ライブラリ**です。
-%
-オリジナルデータは URL:\url{http://www.cnbc.cmu.edu/~plaut/xerion/xerion-3.1-nets-share.tar.gz} にあります。すなわち{\Xerion}とは UNIX X window 上で動作するニューラルネットワークシミュレータの ことです。
+**Xerion** とは PMSP96~\citep{PMSP96}で用いられたデータセットの運用を目指した __Python__  **ライブラリ**です。
+
+オリジナルデータは URL:[http://www.cnbc.cmu.edu/~plaut/xerion/xerion-3.1-nets-share.tar.gz](http://www.cnbc.cmu.edu/~plaut/xerion/xerion-3.1-nets-share.tar.gz) にあります。
+すなわち **Xerion** とは UNIX X window 上で動作するニューラルネットワークシミュレータのことです。
 
 ## インストール方法
 \url{https:/github.com/ShinAsakawa/wbai_aphasia} からダウンロードしてください。
