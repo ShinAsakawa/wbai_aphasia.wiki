@@ -1,7 +1,7 @@
 Welcome to the wbai_aphasia wiki!
 https://github.com/ShinAsakawa/wbai_aphasia/wiki/
 
-\nocite{SM89}
+<!--\nocite{SM89}-->
 
 # はじめに
 **Xerion** とは PMSP96~\citep{PMSP96}で用いられたデータセットの運用を目指した __Python__  **ライブラリ**です。
@@ -25,7 +25,7 @@ python setup.py install
 ## 簡単な使い方
 必要最低限の使い方を示します。
 
-\begin{lstlisting}[language=python]
+```python
 import numpy
 import wbai_aphasia as handson
 
@@ -38,4 +38,4 @@ y = np.asarray(data.output, dtype=np.float32)
 model = MLPRegressor()
 model.fit(X,y)
 model.score(X,y)
-\end{lstlisting}
+```
