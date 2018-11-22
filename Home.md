@@ -1,4 +1,3 @@
-Welcome to the wbai_aphasia wiki!
 https://github.com/ShinAsakawa/wbai_aphasia/wiki/
 
 <!--\nocite{SM89}-->
@@ -18,9 +17,9 @@ git clone https:/github.com/ShinAsakawa/wbai_aphasia
 cd wbai_aphasia
 python setup.py install
 ```
-データディレクトリとして，{\tt datadir} と {\tt pkl\_dir} を指定します。
-前者はオリジナルデータの保存場所であり，後者は{\tt pickle} ファイルを保存するディレクトリです。
-フォルトでは {\tt ./data} になっています。
+データディレクトリとして，`datadir` と `pkl_dir` を指定します。
+前者はオリジナルデータの保存場所であり，後者は `pickle` ファイルを保存するディレクトリです。
+フォルトでは `./data` になっています。
 
 ## 簡単な使い方
 必要最低限の使い方を示します。
