@@ -10,8 +10,8 @@ https://github.com/ShinAsakawa/wbai_aphasia/wiki/
 すなわち **Xerion** とは UNIX X window 上で動作するニューラルネットワークシミュレータのことです。
 
 ## インストール方法
-\url{https:/github.com/ShinAsakawa/wbai_aphasia} からダウンロードしてください。
-インストールのオペレーションをいかに示します。
+URL:[https:/github.com/ShinAsakawa/wbai_aphasia](https:/github.com/ShinAsakawa/wbai_aphasia) からダウンロードしてください。
+インストールのオペレーションを以下に示します。
 
 ```python
 git clone https:/github.com/ShinAsakawa/wbai_aphasia
